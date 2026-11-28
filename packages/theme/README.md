@@ -112,6 +112,14 @@ against the scheme that applies there, which makes a dark ancestor or `color-sch
 inside a light page and vice versa. The aliases are generated from `@equinor/eds-tokens`; after
 upgrading it, run `pnpm --filter @equinor/fusion-wc-theme generate:color-scheme`.
 
+When a host customises dark surfaces, set `--eds-color-neutral-1` (canvas) and
+`--eds-color-neutral-2` (surface) alongside `--eds-color-bg-neutral-canvas` and
+`--eds-color-bg-neutral-surface`. Overriding only the semantic roles on an ancestor is not enough:
+an inheriting `<fwc-theme>` resolves those aliases again from the primitives. Set
+`--eds-color-bg-floating` directly; EDS does not alias that role to another primitive. Apply these
+overrides at each intended dark boundary, including explicit dark islands inside light scopes,
+and exclude explicit light boundaries so they keep the EDS light palette.
+
 The light and dark primitive palettes (such as `--eds-color-neutral-1`) still come from the EDS
 stylesheet in the document, which only matches elements in the document tree. Inside another
 component's shadow root, `<fwc-theme color-scheme="…">` therefore can't switch the palette: it

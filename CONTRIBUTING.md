@@ -48,6 +48,10 @@ and use the browser DevTools to emulate `prefers-color-scheme: light` and `dark`
 (Chrome: **Rendering** > **Emulate CSS media feature prefers-color-scheme**). Switch the
 preference without reloading; colours should update immediately.
 
+With Storybook running, verify host surface-token overrides across inherited, explicit light, and
+nested dark themes with `node --test storybook/.storybook/theme-host-palette.test.mjs`. Set
+`STORYBOOK_URL` if the server is not at `http://127.0.0.1:6006/`.
+
 ### Preview dark mode packages locally
 
 Use the dedicated Verdaccio registry at `http://127.0.0.1:4873/` and an authenticated, user-only

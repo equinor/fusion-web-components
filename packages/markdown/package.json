@@ -49,7 +49,7 @@
     "@equinor/fusion-wc-core": "workspace:^",
     "@equinor/fusion-wc-icon": "workspace:^",
     "lit": "3.3.3",
-    "marked": "^18.2.0",
+    "marked": "^18.3.0",
     "prismjs": "^1.29.0",
     "prosemirror-commands": "^1.7.2",
     "prosemirror-history": "^1.5.1",

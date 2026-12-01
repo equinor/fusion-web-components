@@ -24,6 +24,7 @@ const styleColor: CSSResult = css`
   }
   :host([color='disabled']) {
     --fwc-badge-color: var(--eds-color-bg-disabled);
+    --fwc-badge-ink-color: var(--eds-color-text-neutral-subtle);
   }
 `;
 

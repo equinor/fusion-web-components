@@ -25,6 +25,10 @@ const colorStyle: CSSResult = css`
   }
   :host([color='disabled']) {
     --fwc-avatar-color: var(--eds-color-bg-disabled);
+    --fwc-avatar-ink-color: var(--eds-color-text-neutral-subtle);
+  }
+  :host([color='disabled'][border]) {
+    --fwc-avatar-color: var(--eds-color-border-neutral-strong);
   }
 `;
 

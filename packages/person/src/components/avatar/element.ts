@@ -144,7 +144,7 @@ export class PersonAvatarElement extends PersonBaseElement implements PersonAvat
     if (person.applicationId || person.accountType === 'Admin') {
       const badgeIcon = person.applicationId ? 'apps' : 'star_filled';
       return html`
-        <div slot="badge" id="avatar-badge" style="background-color: ${person.avatarColor};">
+        <div slot="badge" id="avatar-badge">
           <fwc-icon icon="${badgeIcon}"></fwc-icon>
         </div>
       `;

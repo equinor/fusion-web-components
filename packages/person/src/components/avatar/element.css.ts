@@ -64,6 +64,7 @@ const style: CSSResult = css`
   }
 
   #avatar-badge {
+    background-color: var(--eds-color-bg-neutral-fill-emphasis-default);
     color: var(--eds-color-text-neutral-strong-on-emphasis);
     position: absolute;
     right: -0.25em;

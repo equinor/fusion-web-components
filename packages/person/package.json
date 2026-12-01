@@ -48,6 +48,7 @@
   ],
   "customElements": "lib/custom-elements.json",
   "scripts": {
+    "test": "tsc -b && node --test test/failed-avatar.test.mjs",
     "build": "tsc -b",
     "postbuild": "pnpm typedoc",
     "typedoc": "cem analyze --litelement --globs \"src/**/element.ts\" --outdir lib",

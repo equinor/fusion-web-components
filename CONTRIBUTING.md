@@ -49,8 +49,9 @@ and use the browser DevTools to emulate `prefers-color-scheme: light` and `dark`
 preference without reloading; colours should update immediately.
 
 With Storybook running, verify host surface-token overrides across inherited, explicit light, and
-nested dark themes with `node --test storybook/.storybook/theme-host-palette.test.mjs`. Set
-`STORYBOOK_URL` if the server is not at `http://127.0.0.1:6006/`.
+nested dark themes with `pnpm --filter @equinor/fusion-wc-storybook test:theme-host-palette`.
+Set `STORYBOOK_URL` if the server is not at `http://127.0.0.1:6006/`. Run the failed-person
+avatar regression with `pnpm --filter @equinor/fusion-wc-person test`.
 
 ### Preview dark mode packages locally
 
@@ -60,21 +61,22 @@ provide the unchanged dependencies through its npm uplink. Do not commit the con
 
 #### Reuse the commit-qualified snapshot
 
-The retained snapshot comes from `090f40d9` and is tagged `dark-mode-090f40d9`. Obtain the
-trusted `web-090f40d9.json` manifest from whoever provisioned the local registry, and save it
-outside the checkout. The `reuse` command installs all 24 exact versions in a disposable project.
+Obtain the trusted `web-<short-commit>.json` manifest for the intended Web Components
+revision from whoever provisioned the local registry, and save it outside the checkout.
+The `reuse` command installs all exact versions in the manifest in a disposable project.
 It checks the tag, loopback tarball URLs, SHA-512 hashes, and that no transitive dependency
 substitutes an older stable version. It does not publish or retag anything.
 
 ```sh
-node scripts/dark-mode-preview.mjs reuse "$HOME/.config/fusion-dark-mode/web-090f40d9.json"
+node scripts/dark-mode-preview.mjs reuse /path/to/web-manifest.json
 ```
 
 For a disposable consumer checkout, use the exact `version` from the manifest, not `releaseVersion`
-or a stable range. For example:
+or a stable range. For example, with the manifest path set in `WEB_MANIFEST`:
 
 ```sh
-npm install --save-exact @equinor/fusion-wc-theme@2.0.0-dark-mode-090f40d9 \
+version="$(jq -er '.packages["@equinor/fusion-wc-theme"].version' "$WEB_MANIFEST")" &&
+npm install --save-exact "@equinor/fusion-wc-theme@$version" \
   --registry=http://127.0.0.1:4873/ --@equinor:registry=http://127.0.0.1:4873/ \
   --userconfig="$HOME/.config/fusion-dark-mode/npmrc"
 ```

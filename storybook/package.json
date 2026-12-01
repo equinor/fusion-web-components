@@ -7,8 +7,8 @@
   "scripts": {
     "dev": "storybook dev",
     "build": "storybook build -o ./dist",
-    "test": "vitest run",
     "test:people-layout": "node --test .storybook/people-list-layout.test.mjs",
+    "test:theme-host-palette": "node --test .storybook/theme-host-palette.test.mjs",
     "test:setup": "playwright install --only-shell chromium"
   },
   "keywords": [],
@@ -59,7 +59,6 @@
     "@equinor/fusion-wc-theme": "workspace:*",
     "@storybook/react-webpack5": "^10.6.6",
     "playwright": "^1.65.0",
-    "tslib": "^2.9.1",
-    "vitest": "^5.1.0"
+    "tslib": "^2.9.1"
   }
 }

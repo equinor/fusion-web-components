@@ -1,5 +1,11 @@
 # Change Log
 
+## 5.2.5
+
+### Patch Changes
+
+- [#2551](https://github.com/equinor/fusion-web-components/pull/2551) [`729d22d`](https://github.com/equinor/fusion-web-components/commit/729d22d856837b0b645ece6c171f112584f03a8c) Thanks [@chdefrene](https://github.com/chdefrene)! - Remove the temporary light-only Storybook preview and its Playwright test. The preview now loads EDS 2.x CSS variables and follows the browser colour scheme.
+
 ## 5.2.4
 
 ### Patch Changes

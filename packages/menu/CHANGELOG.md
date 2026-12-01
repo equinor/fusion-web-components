@@ -1,5 +1,12 @@
 # Change Log
 
+## 1.2.5
+
+### Patch Changes
+
+- Updated dependencies [[`729d22d`](https://github.com/equinor/fusion-web-components/commit/729d22d856837b0b645ece6c171f112584f03a8c)]:
+  - @equinor/fusion-wc-list@2.0.0
+
 ## 1.2.4
 
 ### Patch Changes

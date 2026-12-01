@@ -1,5 +1,31 @@
 # Change Log
 
+## 3.0.0
+
+### Major Changes
+
+- [#2551](https://github.com/equinor/fusion-web-components/pull/2551) [`729d22d`](https://github.com/equinor/fusion-web-components/commit/729d22d856837b0b645ece6c171f112584f03a8c) Thanks [@chdefrene](https://github.com/chdefrene)! - Use EDS 2.x CSS colour variables so components follow light and dark colour schemes.
+  
+  Component colours now use `var(--eds-color-…)` semantic variables from `@equinor/eds-tokens` 2.x instead of static `@equinor/fusion-web-theme` colour values and hard-coded colours. No colour literals remain: default values of `--fwc-*` colour custom properties change accordingly, the focus colour follows the EDS 2.x focus token, and shadows use `--eds-elevation-low` and `--eds-elevation-high`.
+  
+  - Person type avatar colours, the failed-person avatar and markdown code syntax colours now use EDS semantic colours. `<fwc-person-avatar>` renders the failed-person avatar inline, so it follows colour scheme changes; the `resolveFailedAvatarUrl` image for other consumers resolves the colours from the document when it is generated. Failed avatars generated with a custom colour keep that colour. The new `isFailedAvatarUrl` helper identifies the default images.
+  - `--fwc-avatar-shadow-color` is removed; override `--fwc-avatar-elevation` instead.
+  - The ripple `--mdc-ripple-color` documentation now names the `<fwc-theme>` default.
+  
+  **Breaking:** components no longer include fallback colours. The host page must load `@equinor/eds-tokens/css/variables` (2.x), and should wrap components in `<fwc-theme>` to choose the colour scheme.
+
+### Patch Changes
+
+- [#2569](https://github.com/equinor/fusion-web-components/pull/2569) [`8ea3bab`](https://github.com/equinor/fusion-web-components/commit/8ea3bab9a5ce525dd0c5bd79173966da228f69d0) Thanks [@odinr](https://github.com/odinr)! - Keep the people search result count and System accounts control in a footer below the scrollable results,
+  so person and service principal names remain unobstructed.
+- Updated dependencies [[`729d22d`](https://github.com/equinor/fusion-web-components/commit/729d22d856837b0b645ece6c171f112584f03a8c)]:
+  - @equinor/fusion-wc-button@3.0.0
+  - @equinor/fusion-wc-checkbox@2.0.0
+  - @equinor/fusion-wc-chip@2.0.0
+  - @equinor/fusion-wc-person@4.0.0
+  - @equinor/fusion-wc-progress-indicator@2.0.0
+  - @equinor/fusion-wc-skeleton@3.0.0
+
 ## 2.2.6
 
 ### Patch Changes

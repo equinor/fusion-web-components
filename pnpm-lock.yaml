@@ -294,7 +294,7 @@ importers:
   packages/icon:
     dependencies:
       '@equinor/eds-icons':
-        specifier: ^1.7.0
+        specifier: ^1.6.0
         version: 1.7.0
       '@equinor/fusion-wc-core':
         specifier: workspace:^

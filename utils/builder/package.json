@@ -19,10 +19,10 @@
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-terser": "^1.0.2",
     "@types/lodash.camelcase": "^4.3.9",
-    "@types/node": "^26.6.6",
-    "filesize": "^11.0.30",
+    "@types/node": "^26.6.11",
+    "filesize": "^11.0.35",
     "lodash.camelcase": "^4.3.0",
-    "rollup": "^4.68.2",
+    "rollup": "^4.69.0",
     "tslib": "^2.9.1"
   }
 }

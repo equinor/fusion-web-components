@@ -58,7 +58,7 @@
     "@equinor/fusion-wc-textinput": "workspace:*",
     "@equinor/fusion-wc-theme": "workspace:*",
     "@storybook/react-webpack5": "^10.6.6",
-    "playwright": "^1.65.0",
+    "playwright": "^1.65.2",
     "tslib": "^2.9.1"
   }
 }

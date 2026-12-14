@@ -125,8 +125,8 @@ importers:
         specifier: workspace:^
         version: link:../icon
       '@equinor/fusion-web-theme':
-        specifier: ^0.1.12
-        version: 0.1.12
+        specifier: ^0.2.0
+        version: 0.2.0
       '@material/mwc-button':
         specifier: ^0.27.0
         version: 0.27.0
@@ -218,8 +218,8 @@ importers:
         specifier: workspace:^
         version: link:../core
       '@equinor/fusion-web-theme':
-        specifier: ^0.1.12
-        version: 0.1.12
+        specifier: ^0.2.0
+        version: 0.2.0
       date-fns:
         specifier: ^4.4.0
         version: 4.4.0
@@ -246,8 +246,8 @@ importers:
         specifier: workspace:^
         version: link:../core
       '@equinor/fusion-web-theme':
-        specifier: ^0.1.12
-        version: 0.1.12
+        specifier: ^0.2.0
+        version: 0.2.0
       lit:
         specifier: ^3.0.2
         version: 3.3.3
@@ -271,8 +271,8 @@ importers:
         specifier: workspace:^
         version: link:../core
       '@equinor/fusion-web-theme':
-        specifier: ^0.1.12
-        version: 0.1.12
+        specifier: ^0.2.0
+        version: 0.2.0
       '@material/mwc-formfield':
         specifier: ^0.27.0
         version: 0.27.0
@@ -349,8 +349,8 @@ importers:
         specifier: workspace:^
         version: link:../core
       '@equinor/fusion-web-theme':
-        specifier: ^0.1.12
-        version: 0.1.12
+        specifier: ^0.2.0
+        version: 0.2.0
       lit:
         specifier: ^3.0.2
         version: 3.3.3
@@ -386,8 +386,8 @@ importers:
         specifier: workspace:^
         version: link:../radio
       '@equinor/fusion-web-theme':
-        specifier: ^0.1.12
-        version: 0.1.12
+        specifier: ^0.2.0
+        version: 0.2.0
       '@material/mwc-list':
         specifier: ^0.27.0
         version: 0.27.0
@@ -509,8 +509,8 @@ importers:
         specifier: workspace:^
         version: link:../core
       '@equinor/fusion-web-theme':
-        specifier: ^0.1.12
-        version: 0.1.12
+        specifier: ^0.2.0
+        version: 0.2.0
       lit:
         specifier: ^3.0.2
         version: 3.3.3
@@ -558,8 +558,8 @@ importers:
         specifier: workspace:^
         version: link:../skeleton
       '@equinor/fusion-web-theme':
-        specifier: ^0.1.12
-        version: 0.1.12
+        specifier: ^0.2.0
+        version: 0.2.0
       '@lit/context':
         specifier: ^1.1.6
         version: 1.1.6
@@ -607,8 +607,8 @@ importers:
         specifier: workspace:^
         version: link:../textinput
       '@equinor/fusion-web-theme':
-        specifier: ^0.1.12
-        version: 0.1.12
+        specifier: ^0.2.0
+        version: 0.2.0
       '@floating-ui/dom':
         specifier: ^1.8.0
         version: 1.8.0
@@ -691,8 +691,8 @@ importers:
         specifier: workspace:^
         version: link:../core
       '@equinor/fusion-web-theme':
-        specifier: ^0.1.12
-        version: 0.1.12
+        specifier: ^0.2.0
+        version: 0.2.0
       lit:
         specifier: ^3.0.2
         version: 3.3.3
@@ -815,8 +815,8 @@ importers:
         specifier: workspace:^
         version: link:../menu
       '@equinor/fusion-web-theme':
-        specifier: ^0.1.12
-        version: 0.1.12
+        specifier: ^0.2.0
+        version: 0.2.0
       '@material/mwc-select':
         specifier: ^0.27.0
         version: 0.27.0
@@ -946,8 +946,8 @@ importers:
         specifier: workspace:^
         version: link:../core
       '@equinor/fusion-web-theme':
-        specifier: ^0.1.12
-        version: 0.1.12
+        specifier: ^0.2.0
+        version: 0.2.0
       '@material/theme':
         specifier: ^14.0.0
         version: 14.0.0
@@ -1416,8 +1416,8 @@ packages:
   '@equinor/eds-tokens@2.3.2':
     resolution: {integrity: sha512-XdLnBF0TwjhGAEWRmz2mO4eagiZ7x3uoMzpvr3XE3tUyOA7Oh2UBbDGx4wfmd3DTDPut+gVnyed5w/HcRsR6CQ==}
 
-  '@equinor/fusion-web-theme@0.1.12':
-    resolution: {integrity: sha512-Zusu+QcXbgseaAh0fTrUPrPAEJU3SK3vIGX3YjvfDGw9Z/1BBd+UwZ92V3ZiKYm77g6rgA0SB3dYxxFUMwNNJg==}
+  '@equinor/fusion-web-theme@0.2.0':
+    resolution: {integrity: sha512-ANUcpncsEfJc3lQ2Z5uVrGKiKvN8j80iNJOkDOK+fLlYfx6/s5sL9n9fhJ/0+Lj0ynaOXExEClw+6qaTGTZmyg==}
 
   '@esbuild/aix-ppc64@0.28.2':
     resolution: {integrity: sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==}
@@ -3290,9 +3290,6 @@ packages:
 
   css.escape@1.5.1:
     resolution: {integrity: sha512-YUifsXXuknHlUsmlgyY0PKzgPOr7/FjCePfHNt0jxm83wHZi44VDMQ7/fGNkjY3/jV1MC+1CmZbaHzugyeRtpg==}
-
-  csstype@3.2.3:
-    resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
 
   csstype@3.2.4:
     resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
@@ -5195,10 +5192,10 @@ snapshots:
 
   '@equinor/eds-tokens@2.3.2': {}
 
-  '@equinor/fusion-web-theme@0.1.12':
+  '@equinor/fusion-web-theme@0.2.0':
     dependencies:
       '@equinor/eds-tokens': 0.9.2
-      csstype: 3.2.3
+      csstype: 3.2.4
 
   '@esbuild/aix-ppc64@0.28.2':
     optional: true
@@ -7000,8 +6997,6 @@ snapshots:
   css-what@6.2.2: {}
 
   css.escape@1.5.1: {}
-
-  csstype@3.2.3: {}
 
   csstype@3.2.4: {}
 

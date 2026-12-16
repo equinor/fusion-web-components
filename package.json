@@ -55,7 +55,7 @@
     "@types/react": "^19.3.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.11",
     "del-cli": "^8.0.1",
     "typescript": "^7.0.2"
   }

@@ -25,7 +25,7 @@
     "remark-gfm": "^4.0.1",
     "storybook": "^10.6.9",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.2"
   },
   "devDependencies": {
     "@equinor/eds-tokens": "^2.3.2",
@@ -58,7 +58,7 @@
     "@equinor/fusion-wc-textinput": "workspace:*",
     "@equinor/fusion-wc-theme": "workspace:*",
     "@storybook/react-webpack5": "^10.6.9",
-    "playwright": "^1.65.0",
+    "playwright": "^1.66.0",
     "tslib": "^2.9.1"
   }
 }

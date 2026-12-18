@@ -421,8 +421,8 @@ importers:
         specifier: ^3.0.2
         version: 3.3.3
       marked:
-        specifier: ^18.2.0
-        version: 18.4.0
+        specifier: ^18.4.2
+        version: 18.4.2
       prismjs:
         specifier: ^1.29.0
         version: 1.30.0
@@ -3885,8 +3885,8 @@ packages:
   markdown-table@3.0.4:
     resolution: {integrity: sha512-wiYz4+JrLyb/DqW2hkFJxP7Vd7JuTDm77fvbM8VfEQdmSMqcImWeeRbHwZjBjIFki/VaMK2BhFi7oUUZeM5bqw==}
 
-  marked@18.4.0:
-    resolution: {integrity: sha512-evbvoaiBPFO2lk2kSkIbrwjPMuX/HjKyefPdZbtwccsJWY91xlLF/SzB5hRsAOwStztmKC09i+IGsUcTYMt//A==}
+  marked@18.4.2:
+    resolution: {integrity: sha512-EHujIgGWudiac7qfNcbxZNaxyQej0dGsZhcxGzbnO4HeqaAntrvOnVE5RGrDRMMLjnmooblSINei/xD05Ma0wQ==}
     engines: {node: '>= 20'}
     hasBin: true
 
@@ -7560,7 +7560,7 @@ snapshots:
 
   markdown-table@3.0.4: {}
 
-  marked@18.4.0: {}
+  marked@18.4.2: {}
 
   mdast-util-find-and-replace@3.0.2:
     dependencies:

@@ -13,10 +13,18 @@ const template = readFileSync(
   new URL('../../packages/people/src/components/list/element.ts', import.meta.url),
   'utf8',
 );
+const baseTableSource = readFileSync(
+  new URL('../../packages/people/src/components/base/element.css.ts', import.meta.url),
+  'utf8',
+);
 // Exercise the production layout CSS without importing Lit or fetching person data.
 // Theme interpolations only supply colours, which do not affect these geometry assertions.
 const styles = source.match(/css`([\s\S]*?)`;/)?.[1].replace(/\$\{[\s\S]*?\}/g, 'transparent');
 assert.ok(styles, 'Expected the people list stylesheet');
+const baseTableStyles = baseTableSource
+  .match(/css`([\s\S]*?)`;/)?.[1]
+  .replace(/\$\{[\s\S]*?\}/g, '8px');
+assert.ok(baseTableStyles, 'Expected the people base table stylesheet');
 let browser;
 
 before(async () => {
@@ -106,3 +114,126 @@ for (const count of [1, 12]) {
     });
   }
 }
+
+test('people table name cells stay vertically aligned with sibling cells', async () => {
+  const page = await browser.newPage();
+  try {
+    await page.route('**/*', (route) => route.abort());
+    await page.setContent('<div id="host"></div>');
+    await page.evaluate(
+      ({ baseTableStyles }) => {
+        const host = document.querySelector('#host');
+        host.style.cssText = 'width: 720px; font: 16px sans-serif;';
+        const root = host.attachShadow({ mode: 'open' });
+        root.innerHTML = `<style>${baseTableStyles}</style>
+          <div id="table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="avatar">Avatar</th>
+                  <th class="name">Name</th>
+                  <th class="email">Email</th>
+                  <th class="remove">Remove</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-case="single">
+                  <td class="avatar"><div style="width: 32px; height: 32px; margin: 0 auto;"></div></td>
+                  <td class="name"><p>Carson Stark</p></td>
+                  <td class="email">Roosevelt52@equinor.com</td>
+                  <td class="remove"><div style="width: 24px; height: 24px; margin: 0 auto;"></div></td>
+                </tr>
+                <tr data-case="expired">
+                  <td class="avatar"><div style="width: 32px; height: 32px; margin: 0 auto;"></div></td>
+                  <td class="name">
+                    <p>Micheal Johnson I</p>
+                    <p class="expired">Account expired</p>
+                  </td>
+                  <td class="email">Lamont.Torp75@equinor.com</td>
+                  <td class="remove"><div style="width: 24px; height: 24px; margin: 0 auto;"></div></td>
+                </tr>
+                <tr data-case="long">
+                  <td class="avatar"><div style="width: 32px; height: 32px; margin: 0 auto;"></div></td>
+                  <td class="name"><p>Very Long Person Name That Exceeds The Fixed Table Column Width</p></td>
+                  <td class="email">long@equinor.com</td>
+                  <td class="remove"><div style="width: 24px; height: 24px; margin: 0 auto;"></div></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>`;
+      },
+      { baseTableStyles },
+    );
+
+    const rows = await page.evaluate(() => {
+      const root = document.querySelector('#host').shadowRoot;
+      return [...root.querySelectorAll('tbody tr')].map((row) => {
+        const nameCell = row.querySelector('td.name');
+        const emailCell = row.querySelector('td.email');
+        const nameText = nameCell.querySelector('p:first-child');
+        const expiredText = nameCell.querySelector('p.expired');
+        const nameRect = nameCell.getBoundingClientRect();
+        const emailRect = emailCell.getBoundingClientRect();
+        const nameTextRect = nameText.getBoundingClientRect();
+        const expiredRect = expiredText?.getBoundingClientRect() ?? null;
+        const nameTextStyle = getComputedStyle(nameText);
+        return {
+          kind: row.dataset.case,
+          nameDisplay: getComputedStyle(nameCell).display,
+          nameTop: nameRect.top,
+          nameBottom: nameRect.bottom,
+          nameHeight: nameRect.height,
+          nameRight: nameRect.right,
+          emailTop: emailRect.top,
+          emailBottom: emailRect.bottom,
+          emailHeight: emailRect.height,
+          nameTextCenterY: nameTextRect.top + nameTextRect.height / 2,
+          emailCenterY: emailRect.top + emailRect.height / 2,
+          nameTextBottom: nameTextRect.bottom,
+          nameTextRight: nameTextRect.right,
+          nameTextOverflow: nameTextStyle.textOverflow,
+          nameOverflowX: nameTextStyle.overflowX,
+          expiredTop: expiredRect?.top ?? null,
+        };
+      });
+    });
+
+    for (const row of rows) {
+      assert.equal(row.nameDisplay, 'table-cell', `${row.kind}: td.name must remain a table-cell`);
+      assert.ok(
+        Math.abs(row.nameTop - row.emailTop) <= 0.5,
+        `${row.kind}: td.name top must match sibling cells`,
+      );
+      assert.ok(
+        Math.abs(row.nameBottom - row.emailBottom) <= 0.5,
+        `${row.kind}: td.name bottom border must match sibling cells`,
+      );
+      assert.ok(
+        Math.abs(row.nameHeight - row.emailHeight) <= 0.5,
+        `${row.kind}: td.name height must match sibling cells`,
+      );
+    }
+
+    const single = rows.find((row) => row.kind === 'single');
+    assert.ok(
+      Math.abs(single.nameTextCenterY - single.emailCenterY) <= 1,
+      'Single-line name text must be vertically centered with sibling cells',
+    );
+
+    const expired = rows.find((row) => row.kind === 'expired');
+    assert.ok(
+      expired.expiredTop > expired.nameTextBottom,
+      'Expired label must render below the person name with vertical spacing',
+    );
+
+    const longRow = rows.find((row) => row.kind === 'long');
+    assert.equal(longRow.nameTextOverflow, 'ellipsis');
+    assert.equal(longRow.nameOverflowX, 'hidden');
+    assert.ok(
+      longRow.nameTextRight <= longRow.nameRight + 0.5,
+      'Long person name must truncate inside the name column',
+    );
+  } finally {
+    await page.close();
+  }
+});

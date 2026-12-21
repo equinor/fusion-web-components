@@ -97,15 +97,15 @@ export const peopleBaseStyle: CSSResult = css`
   }
 
   table tbody tr .name {
-    display: flex;
-    flex-direction: column;
-    gap: 0.25rem;
-
     p {
       margin: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
 
     p.expired {
+      margin-top: 0.25rem;
       color: var(--eds-color-text-danger-subtle);
     }
   }

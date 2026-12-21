@@ -77,7 +77,7 @@ dependencies:
         repo_id: 693772387
     'changesets/action@v2':
         ref: 'v2'
-        commit: 'sha1-ae32849d5ba541f9ae29e40e22a623bc13562f51'
+        commit: 'sha1-8e7ff653316c02f4d48119ea3c54515d9625d65a'
         owner_id: 51163350
         repo_id: 202093906
     'chromaui/action@v18':

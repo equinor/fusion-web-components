@@ -99,10 +99,7 @@ export type PersonItemSize = 'small' | 'medium' | 'large';
 export type PersonSuggestResultAccountType = 'Person' | 'SystemAccount' | 'Unknown';
 
 export type ServicePrincipalType =
-  | 'Application'
-  | 'ManagedIdentity'
-  | 'ServicePrincipal'
-  | 'Unknown';
+  'Application' | 'ManagedIdentity' | 'ServicePrincipal' | 'Unknown';
 
 export type PersonSuggestResultPersonAccountType =
   | 'Unknown'

@@ -57,6 +57,6 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
     "del-cli": "^8.0.1",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }

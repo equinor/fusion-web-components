@@ -1,5 +1,12 @@
 # Change Log
 
+## 1.1.11
+
+### Patch Changes
+
+- Updated dependencies [[`6282fe7`](https://github.com/equinor/fusion-web-components/commit/6282fe76e4cc9eb745fa11c2226a87ce4052db60), [`ed40901`](https://github.com/equinor/fusion-web-components/commit/ed40901c2720a8126f69e384998242c58ac85d52)]:
+  - @equinor/fusion-wc-people@3.0.1
+
 ## 1.1.10
 
 ### Patch Changes

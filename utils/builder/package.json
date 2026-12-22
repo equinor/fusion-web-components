@@ -22,7 +22,7 @@
     "@types/node": "^26.6.12",
     "filesize": "^11.0.36",
     "lodash.camelcase": "^4.3.0",
-    "rollup": "^4.71.0",
+    "rollup": "^5.0.4",
     "tslib": "^2.9.1"
   }
 }

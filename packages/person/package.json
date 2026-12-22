@@ -1,6 +1,6 @@
 {
   "name": "@equinor/fusion-wc-person",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "description": "A web component library for person-related UI elements",
   "main": "lib/index.js",
   "types": "lib/types/index.d.ts",

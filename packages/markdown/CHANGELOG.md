@@ -1,5 +1,11 @@
 # Change Log
 
+## 2.0.1
+
+### Patch Changes
+
+- [#2605](https://github.com/equinor/fusion-web-components/pull/2605) [`e6eb999`](https://github.com/equinor/fusion-web-components/commit/e6eb99948fd750cdf09f25b282597ec044b2a20d) Thanks [@fusion-greenkeeper](https://github.com/apps/fusion-greenkeeper)! - Update ProseMirror dependencies.
+
 ## 2.0.0
 
 ### Major Changes

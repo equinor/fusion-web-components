@@ -1,5 +1,11 @@
 # Change Log
 
+## 5.2.6
+
+### Patch Changes
+
+- [#2558](https://github.com/equinor/fusion-web-components/pull/2558) [`a46cf28`](https://github.com/equinor/fusion-web-components/commit/a46cf284806cabf36fb63ca4428da71ddbec1b95) Thanks [@odinr](https://github.com/odinr)! - Update Storybook packages to 10.6.9.
+
 ## 5.2.5
 
 ### Patch Changes

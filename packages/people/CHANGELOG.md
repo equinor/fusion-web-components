@@ -1,5 +1,13 @@
 # Change Log
 
+## 3.0.1
+
+### Patch Changes
+
+- [#2623](https://github.com/equinor/fusion-web-components/pull/2623) [`6282fe7`](https://github.com/equinor/fusion-web-components/commit/6282fe76e4cc9eb745fa11c2226a87ce4052db60) Thanks [@eikeland](https://github.com/eikeland)! - Keep `td.name` in people table views as a native table cell so person names and row borders align vertically with sibling cells.
+
+- [#2594](https://github.com/equinor/fusion-web-components/pull/2594) [`ed40901`](https://github.com/equinor/fusion-web-components/commit/ed40901c2720a8126f69e384998242c58ac85d52) Thanks [@fusion-greenkeeper](https://github.com/apps/fusion-greenkeeper)! - Update Fusion web theme dependency to 0.2.0.
+
 ## 3.0.0
 
 ### Major Changes

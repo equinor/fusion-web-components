@@ -1126,8 +1126,8 @@ importers:
         specifier: ^26.6.12
         version: 26.6.12
       filesize:
-        specifier: ^11.0.36
-        version: 11.0.36
+        specifier: ^11.0.39
+        version: 11.0.39
       lodash.camelcase:
         specifier: ^4.3.0
         version: 4.3.0
@@ -3489,8 +3489,8 @@ packages:
       picomatch:
         optional: true
 
-  filesize@11.0.36:
-    resolution: {integrity: sha512-Vz9v7EIcWoGpx2DSSeioLAuoh55BcjJ1LuP/LcfcskVyTUpMew3jRxtqWk55zdCoqvReh3hKWHH6FLjtlzoO0g==}
+  filesize@11.0.39:
+    resolution: {integrity: sha512-3r7OGxsXFNaD/AZl/oSdmXwm4Umst/3H9TNP/9sE/S/m4BvrJLgoDixJ4ic4a4h1pFZGqyv5CkXQXKRKb/LELg==}
     engines: {node: '>= 10.8.0'}
 
   fill-range@7.1.1:
@@ -7168,7 +7168,7 @@ snapshots:
     optionalDependencies:
       picomatch: 4.0.7
 
-  filesize@11.0.36: {}
+  filesize@11.0.39: {}
 
   fill-range@7.1.1:
     dependencies:

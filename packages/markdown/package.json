@@ -55,13 +55,13 @@
     "prosemirror-history": "^1.5.3",
     "prosemirror-inputrules": "^1.7.0",
     "prosemirror-keymap": "^1.2.3",
-    "prosemirror-markdown": "^1.14.1",
+    "prosemirror-markdown": "^1.14.3",
     "prosemirror-model": "^1.25.13",
     "prosemirror-schema-basic": "^1.2.5",
     "prosemirror-schema-list": "^1.6.1",
     "prosemirror-state": "^1.4.4",
-    "prosemirror-transform": "^1.12.8",
-    "prosemirror-view": "^1.44.3"
+    "prosemirror-transform": "^1.13.0",
+    "prosemirror-view": "^1.44.4"
   },
   "devDependencies": {
     "@custom-elements-manifest/analyzer": "^0.11.0",

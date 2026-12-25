@@ -24,8 +24,8 @@
     "react-dom": "^19.3.1",
     "remark-gfm": "^4.0.1",
     "storybook": "^10.6.9",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.2"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
   },
   "devDependencies": {
     "@equinor/eds-tokens": "^2.3.2",

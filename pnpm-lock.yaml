@@ -439,7 +439,7 @@ importers:
         specifier: ^1.2.3
         version: 1.2.3
       prosemirror-markdown:
-        specifier: ^1.14.3
+        specifier: ^1.14.1
         version: 1.14.3
       prosemirror-model:
         specifier: ^1.25.13
@@ -454,10 +454,10 @@ importers:
         specifier: ^1.4.4
         version: 1.4.4
       prosemirror-transform:
-        specifier: ^1.13.0
+        specifier: ^1.12.8
         version: 1.13.0
       prosemirror-view:
-        specifier: ^1.44.4
+        specifier: ^1.44.3
         version: 1.44.4
     devDependencies:
       '@custom-elements-manifest/analyzer':
@@ -3864,8 +3864,8 @@ packages:
     resolution: {integrity: sha512-g3FeP20LNwhALb/6Cz6Dd4F2ngze0jz7tbzrD2wAV+o9FeNHe4rL+yK2md0J/fiSf1sa1ADhXqi5+oVwOM/eGw==}
     engines: {node: '>=8'}
 
-  markdown-it@15.1.1:
-    resolution: {integrity: sha512-WFl3qzM6UE+l16RsKrMG36JkOZKNiKWqnhDvw5ImDyMyqsxYET5IZa8sl1q2I3kal99j+9MKi8xmvIaQ4DG2xg==}
+  markdown-it@15.2.1:
+    resolution: {integrity: sha512-PCYTS+RkUhupN3irJZ6xM2abuE0cBdG+Ppyxf+UTOd6t5m4zCS+iBcy2tkOSPmSxcpYRR7VvdIKP1HIf23GbrQ==}
     hasBin: true
 
   markdown-table@3.0.4:
@@ -7510,7 +7510,7 @@ snapshots:
     dependencies:
       semver: 6.3.2
 
-  markdown-it@15.1.1:
+  markdown-it@15.2.1:
     dependencies:
       argparse: 3.0.5
       entities: 8.1.0
@@ -8130,7 +8130,7 @@ snapshots:
 
   prosemirror-markdown@1.14.3:
     dependencies:
-      markdown-it: 15.1.1
+      markdown-it: 15.2.1
       prosemirror-model: 1.25.13
 
   prosemirror-model@1.25.13:

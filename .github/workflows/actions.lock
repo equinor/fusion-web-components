@@ -9,7 +9,7 @@ workflows:
     '.github/workflows/chromatic.yml':
         - 'actions/checkout@v7'
         - 'actions/setup-node@v4'
-        - 'chromaui/action@v18'
+        - 'chromaui/action@v19'
         - 'pnpm/action-setup@v4'
     '.github/workflows/codeql-analysis.yml':
         - 'actions/checkout@v7'
@@ -80,9 +80,9 @@ dependencies:
         commit: 'sha1-8e7ff653316c02f4d48119ea3c54515d9625d65a'
         owner_id: 51163350
         repo_id: 202093906
-    'chromaui/action@v18':
-        ref: 'v18'
-        commit: 'sha1-2b75e3340bcec86b4ae38c6a10f14831114e8137'
+    'chromaui/action@v19':
+        ref: 'v19'
+        commit: 'sha1-b89b03bdfe16d94ac5117dde8d322d02d278d9ff'
         owner_id: 24584319
         repo_id: 213995974
     'davidwengier/postadaptivecard@v1.0.4':

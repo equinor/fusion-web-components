@@ -68,7 +68,7 @@
     "@equinor/fusion-wc-builder": "workspace:^",
     "@types/prismjs": "^1.26.6",
     "tslib": "^2.9.1",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "repository": {
     "type": "git",

@@ -49,7 +49,7 @@
     "@equinor/fusion-wc-core": "workspace:^",
     "@equinor/fusion-wc-icon": "workspace:^",
     "lit": "3.3.3",
-    "marked": "^18.4.4",
+    "marked": "^18.2.0",
     "prismjs": "^1.29.0",
     "prosemirror-commands": "^1.7.2",
     "prosemirror-history": "^1.5.3",
@@ -68,7 +68,7 @@
     "@equinor/fusion-wc-builder": "workspace:^",
     "@types/prismjs": "^1.26.6",
     "tslib": "^2.9.1",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "repository": {
     "type": "git",

@@ -52,10 +52,10 @@
   "dependencies": {
     "@changesets/changelog-github": "^1.0.1",
     "@changesets/cli": "^3.2.0",
-    "@types/react": "^19.3.3"
+    "@types/react": "^19.3.4"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "del-cli": "^8.0.1",
     "typescript": "^7.0.2"
   }
